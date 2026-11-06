@@ -7,6 +7,7 @@
 #
 layout: page
 title: About
+hide_title: true
 permalink: /
 ---
 
@@ -16,3 +17,8 @@ This website is still under construction.
 Please email me at [daniel.sh.hsu@gmail.com](mailto:daniel.sh.hsu@gmail.com)
 (or [shih-hsuan.hsu@austin.utexas.edu](mailto:shih-hsuan.hsu@austin.utexas.edu))
 for any inquiries or to request my CV.
+
+## Research {#research}
+
+{% assign research_page = site.pages | where: "path", "research.md" | first %}
+{{ research_page.content | markdownify }}
