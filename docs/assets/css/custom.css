@@ -1,21 +1,5 @@
-.hidden-links, .hidden-links:visited {
-    color: inherit;
-    text-decoration: none;
-}
-
-.hidden-links:hover {
-    color: #329ce2;
-    text-decoration: underline;
-}
-
 a {
     color: #329ce2;
-}
-
-.profile-affiliation {
-    max-width: 55ch;
-    margin-top: 1rem;
-    font-size: clamp(1.125rem, 2.5vw, 1.375rem);
 }
 
 .profile-affiliation a {
