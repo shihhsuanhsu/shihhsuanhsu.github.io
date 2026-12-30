@@ -13,7 +13,7 @@ permalink: /
 
 I am an Economics Ph.D. candidate at
 <a href="https://liberalarts.utexas.edu/economics/faculty/sh54947" class="hidden-links">The University of Texas at Austin</a>.
-This website is still under construction.
+
 Please email me at [daniel.sh.hsu@gmail.com](mailto:daniel.sh.hsu@gmail.com)
 (or [shih-hsuan.hsu@austin.utexas.edu](mailto:shih-hsuan.hsu@austin.utexas.edu))
 for any inquiries or to request my CV.
@@ -22,6 +22,8 @@ for any inquiries or to request my CV.
 <h1>{{ site.title | escape }}</h1>
 <p class="profile-affiliation">I’m a Ph.D. candidate in economics at
     <a href="https://liberalarts.utexas.edu/economics/faculty/sh54947">The University of Texas at Austin</a>.
+    This website is still under construction.
+    Please reach out using the contact information below for any inquires or to request my CV.
 </p>
 <ul class="profile-contact">
     <li>
