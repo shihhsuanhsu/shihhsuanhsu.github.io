@@ -1,13 +1,13 @@
-title: Shih-Hsuan (Daniel) Hsu
+title: Shih-Hsuan Hsu
 author:
-  name: Shih-Hsuan (Daniel) Hsu
+  name: Shih-Hsuan Hsu
   email: daniel.sh.hsu@gmail.com
   work_email: shih-hsuan.hsu@austin.utexas.edu
 
 # The `>` after `description:` means to ignore line-breaks until next key.
 # If you want to omit the line-break after the end of text, use `>-` instead.
 description: >
-  Shih-Hsuan (Daniel) Hsu is a Ph.D. candidate in economics at The University of Texas at Austin.
+  Shih-Hsuan Hsu is a Ph.D. candidate in economics at The University of Texas at Austin.
 
 # Build settings
 
