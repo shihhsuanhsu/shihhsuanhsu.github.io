@@ -19,7 +19,7 @@ permalink: /
 </p>
 <ul class="profile-contact">
     <li>
-        <span class="contact-label">Personal email:</span>
+        <span class="contact-label">Preferred email:</span>
         <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a>
     </li>
     <li>
