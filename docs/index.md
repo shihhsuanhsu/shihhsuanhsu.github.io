@@ -11,19 +11,19 @@ hide_title: true
 permalink: /
 ---
 
-<h1>{{ site.title | escape }}</h1>
+<h1 class="home-title">{{ site.title | escape }}</h1>
 <p class="profile-affiliation">I’m a Ph.D. candidate in economics at
-    <a href="https://liberalarts.utexas.edu/economics/faculty/sh54947">The University of Texas at Austin</a>.
+    <a class="hidden-links" href="https://liberalarts.utexas.edu/economics/faculty/sh54947">The University of Texas at Austin</a>.
     This website is still under construction.
     Please reach out using the contact information below for any inquires or to request my CV.
 </p>
 <ul class="profile-contact">
     <li>
-        <span class="contact-label">Personal email</span>
+        <span class="contact-label">Personal email:</span>
         <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a>
     </li>
     <li>
-        <span class="contact-label">University email</span>
+        <span class="contact-label">University email:</span>
         <a href="mailto:{{ site.author.work_email }}">{{ site.author.work_email }}</a>
     </li>
 </ul>
