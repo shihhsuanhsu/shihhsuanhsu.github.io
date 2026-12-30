@@ -1,3 +1,7 @@
+a {
+    color: #329ce2;
+}
+
 .hidden-links, .hidden-links:visited {
     color: inherit;
     text-decoration: none;
@@ -8,18 +12,6 @@
     text-decoration: underline;
 }
 
-a {
-    color: #329ce2;
-}
-
-.profile-affiliation a {
-    color: inherit;
-}
-
-.profile-affiliation a:hover {
-    color: var(--link-color);
-}
-
 .profile-contact {
     display: flex;
     flex-wrap: wrap;
@@ -28,6 +20,6 @@ a {
     list-style: none;
 }
 
-.home-title {
+.post-content .home-title {
   margin-top: 0;
 }
