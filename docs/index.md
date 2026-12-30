@@ -15,7 +15,7 @@ permalink: /
 <p class="profile-affiliation">I’m a Ph.D. candidate in economics at
     <a class="hidden-links" href="https://liberalarts.utexas.edu/economics/faculty/sh54947">The University of Texas at Austin</a>.
     This website is still under construction.
-    Please reach out using the contact information below for any inquires or to request my CV.
+    Please use the contact information below if you have any questions or would like to request my CV.
 </p>
 <ul class="profile-contact">
     <li>
