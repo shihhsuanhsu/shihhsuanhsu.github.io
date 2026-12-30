@@ -18,6 +18,23 @@ Please email me at [daniel.sh.hsu@gmail.com](mailto:daniel.sh.hsu@gmail.com)
 (or [shih-hsuan.hsu@austin.utexas.edu](mailto:shih-hsuan.hsu@austin.utexas.edu))
 for any inquiries or to request my CV.
 
+
+<h1>{{ site.title | escape }}</h1>
+<p class="profile-affiliation">I’m a Ph.D. candidate in economics at
+    <a href="https://liberalarts.utexas.edu/economics/faculty/sh54947">The University of Texas at Austin</a>.
+</p>
+<ul class="profile-contact">
+    <li>
+        <span class="contact-label">Personal email</span>
+        <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a>
+    </li>
+    <li>
+        <span class="contact-label">University email</span>
+        <a href="mailto:{{ site.author.work_email }}">{{ site.author.work_email }}</a>
+    </li>
+</ul>
+
+
 ## Research {#research}
 
 {% assign research_page = site.pages | where: "path", "research.md" | first %}

@@ -4,4 +4,4 @@ title: CV
 permalink: /cv/
 ---
 
-Please email me at [daniel.sh.hsu@gmail.com](mailto:daniel.sh.hsu@gmail.com) to request my CV.
+Please email me at [{{ site.author.email }}](mailto:{{ site.author.email }}) to request my CV.
